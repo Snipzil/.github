@@ -2,6 +2,7 @@
   <a href="https://sxpanel.org"><img src="./assets/snipzil-sxpanel.svg" width="100%" alt="Snipzil / sxPanel" /></a>
   <h2>Hey, I’m Snipz 👋</h2>
   <p>I build server tools, web dashboards and Discord bots for gaming communities.</p>
+  <p>I love reverse engineering. Give me two apps that talk to each other and I’ll want to know what they’re saying.</p>
   <p><a href="https://discord.com/users/266051538194006016">Discord</a> · <a href="https://github.com/Snipzil?tab=repositories">Repositories</a> · <a href="https://ko-fi.com/Snipzil">Ko-fi</a></p>
 
   <h2><a href="https://sxpanel.org">sxPanel</a></h2>
@@ -21,7 +22,12 @@
   <p><img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express&amp;theme=dark" width="200" alt="React, Tailwind CSS, Vite, Node.js and Express" /></p>
   <p><strong>Databases &amp; tools</strong></p>
   <p><img src="https://skillicons.dev/icons?i=mysql,sqlite,discordjs,git,github&amp;theme=dark" width="200" alt="MySQL, SQLite, Discord.js, Git and GitHub" /></p>
-  <p><strong>Networking &amp; security</strong></p>
+  <p><strong>Game servers</strong></p>
+  <p><code>FiveM</code> <code>RedM</code> <code>Qbox</code> <code>ox_lib</code> <code>oxmysql</code></p>
+
+  <h2>Networking &amp; security</h2>
+  <p>I click <kbd>Join</kbd>. What did my game send, and what came back?</p>
+  <p><img src="./assets/traffic.svg" width="420" alt="A game exchanges requests and responses with a server through an API" /></p>
   <p>
     <a href="https://www.wireshark.org/"><img src="./assets/wireshark.svg" alt="Wireshark" /></a>&nbsp;<a href="https://nginx.org/"><img src="./assets/nginx.svg" alt="NGINX" /></a><br />
     <a href="https://www.docker.com/"><img src="./assets/docker.svg" alt="Docker" /></a>&nbsp;<a href="https://github.com/gitleaks/gitleaks"><img src="./assets/gitleaks.svg" alt="Gitleaks" /></a>
@@ -31,8 +37,17 @@
     <p>I use Wireshark to trace connection issues. In sxPanel, Docker runs NGINX for reverse proxy tests, and Gitleaks scans commits for exposed secrets.</p>
     <p><a href="https://github.com/sxPanel/sxpanel/blob/main/scripts/security/docker-compose.nginx.yml">Proxy test setup</a> · <a href="https://github.com/sxPanel/sxpanel/blob/main/.github/workflows/security.yml">Security workflow</a></p>
   </details>
-  <p><strong>Game servers</strong></p>
-  <p><code>FiveM</code> <code>RedM</code> <code>Qbox</code> <code>ox_lib</code> <code>oxmysql</code></p>
+  <details>
+    <summary>12 tools for exploring how apps work</summary>
+    <p><strong>Packets &amp; connections</strong><br />
+      <a href="https://www.tcpdump.org/">tcpdump</a> · <a href="https://www.wireshark.org/docs/man-pages/tshark.html">TShark</a> · <a href="https://github.com/imsnif/bandwhich">bandwhich</a></p>
+    <p><strong>HTTP &amp; APIs</strong><br />
+      <a href="https://www.postman.com/">Postman</a> · <a href="https://httptoolkit.com/">HTTP Toolkit</a> · <a href="https://mitmproxy.org/">mitmproxy</a></p>
+    <p><strong>Processes &amp; system calls</strong><br />
+      <a href="https://learn.microsoft.com/en-us/sysinternals/downloads/procmon">Process Monitor</a> · <a href="https://strace.io/">strace</a> · <a href="https://github.com/winsiderss/systeminformer">System Informer</a></p>
+    <p><strong>Binaries &amp; file formats</strong><br />
+      <a href="https://github.com/NationalSecurityAgency/ghidra">Ghidra</a> · <a href="https://github.com/icsharpcode/ILSpy">ILSpy</a> · <a href="https://imhex.werwolv.net/">ImHex</a></p>
+  </details>
 
   <h3>Also on GitHub</h3>
   <p><a href="https://github.com/Snipzil/snipz_adminmenu"><strong>Snipz Admin Menu</strong></a> · An in-game Qbox menu for staff duty, vehicle controls and moderation.</p>

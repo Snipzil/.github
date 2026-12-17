@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96">
+  <title>Requests and responses between a game, an API and a server</title>
+  <defs>
+    <linearGradient id="link">
+      <stop stop-color="#ff387c"/><stop offset=".5" stop-color="#b980ff"/><stop offset="1" stop-color="#42caff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .out {animation: send 3.5s ease-in-out infinite}
+      .back {animation: send 3.5s ease-in-out infinite reverse}
+      @keyframes send {0%, 15% {transform:translateX(-45px)} 37%, 44% {transform:translateX(45px)} 56%, 63% {transform:translateX(125px)} 85%, 100% {transform:translateX(215px)}}
+    }
+  </style>
+  <rect width="480" height="96" rx="16" fill="#0d0a19"/>
+  <path d="M70 25H410M70 41H410" stroke="url(#link)" stroke-opacity=".4" stroke-width="2"/>
+  <g transform="translate(85 0)"><path class="out" fill="#ff548b" d="M63 21h14l5 4-5 4H63z"/>
+  <path class="back" fill="#5edcff" d="M77 37H63l-5 4 5 4h14z"/></g>
+  <g fill="#151224" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#ff548b">
+      <rect x="42" y="10" width="56" height="46" rx="12"/>
+      <path d="M60 24h20q5 0 6 7l2 10q-1 7-9-2H61q-8 9-9 2l2-10q1-7 6-7ZM59 31h7m-3.5-3.5v7m14-2h.5m4-3h.5"/>
+    </g>
+    <g stroke="#b980ff">
+      <rect x="212" y="10" width="56" height="46" rx="12"/>
+      <path d="m231 26-8 7 8 7m18-14 8 7-8 7m-6-18-6 22"/>
+    </g>
+    <g stroke="#5edcff">
+      <rect x="382" y="10" width="56" height="46" rx="12"/>
+      <rect x="394" y="21" width="32" height="10" rx="3"/>
+      <rect x="394" y="36" width="32" height="10" rx="3"/>
+      <path d="M400 26h2m-2 15h2"/>
+    </g>
+  </g>
+  <g fill="#f4f3ff" font-family="monospace" font-size="20" text-anchor="middle">
+    <text x="70" y="82">Game</text><text x="240" y="82">API</text><text x="410" y="82">Server</text>
+  </g>
+</svg>
