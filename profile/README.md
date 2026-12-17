@@ -27,8 +27,8 @@
   <p><img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express&amp;theme=dark" width="200" alt="React, Tailwind CSS, Vite, Node.js and Express" /></p>
   <p><strong>Databases &amp; tools</strong></p>
   <p><img src="https://skillicons.dev/icons?i=mysql,sqlite,discordjs,git,github&amp;theme=dark" width="200" alt="MySQL, SQLite, Discord.js, Git and GitHub" /></p>
-  <p><strong>Hosting provider</strong></p>
-  <p><a href="https://www.ovhcloud.com/">OVHcloud</a></p>
+  <p><strong>Hosting</strong></p>
+  <p>I usually host on <a href="https://www.ovhcloud.com/">OVHcloud</a> and sometimes use <a href="https://fly.io/">Fly.io</a>.</p>
 
   <h2>Networking &amp; security</h2>
   <p>I click <kbd>Join</kbd>. What did my game send, and what came back?</p>
