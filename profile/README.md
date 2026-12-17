@@ -1,5 +1,10 @@
 <div align="center">
-  <a href="https://sxpanel.org"><img src="./assets/snipzil-sxpanel.svg" width="100%" alt="Snipzil / sxPanel" /></a>
+  <a href="https://sxpanel.org">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snipzil-sxpanel-still.png" />
+      <img src="./assets/snipzil-sxpanel.svg" width="100%" alt="Snipzil / sxPanel" />
+    </picture>
+  </a>
   <h2>Hey, I’m Snipz 👋</h2>
   <p>I build server tools, web dashboards and Discord bots for gaming communities.</p>
   <p>I love reverse engineering. Give me two apps that talk to each other and I’ll want to know what they’re saying.</p>
