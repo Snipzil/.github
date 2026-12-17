@@ -21,9 +21,16 @@
   <p><img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express&amp;theme=dark" width="200" alt="React, Tailwind CSS, Vite, Node.js and Express" /></p>
   <p><strong>Databases &amp; tools</strong></p>
   <p><img src="https://skillicons.dev/icons?i=mysql,sqlite,discordjs,git,github&amp;theme=dark" width="200" alt="MySQL, SQLite, Discord.js, Git and GitHub" /></p>
-  <p><strong>Networks &amp; security</strong></p>
-  <p><a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" /></a></p>
-  <p>I use packet captures to see what’s happening on the wire and troubleshoot connections.</p>
+  <p><strong>Networking &amp; security</strong></p>
+  <p>
+    <a href="https://www.wireshark.org/"><img src="./assets/wireshark.svg" alt="Wireshark" /></a>&nbsp;<a href="https://nginx.org/"><img src="./assets/nginx.svg" alt="NGINX" /></a><br />
+    <a href="https://www.docker.com/"><img src="./assets/docker.svg" alt="Docker" /></a>&nbsp;<a href="https://github.com/gitleaks/gitleaks"><img src="./assets/gitleaks.svg" alt="Gitleaks" /></a>
+  </p>
+  <details>
+    <summary>How I use these tools</summary>
+    <p>I use Wireshark to trace connection issues. In sxPanel, Docker runs NGINX for reverse proxy tests, and Gitleaks scans commits for exposed secrets.</p>
+    <p><a href="https://github.com/sxPanel/sxpanel/blob/main/scripts/security/docker-compose.nginx.yml">Proxy test setup</a> · <a href="https://github.com/sxPanel/sxpanel/blob/main/.github/workflows/security.yml">Security workflow</a></p>
+  </details>
   <p><strong>Game servers</strong></p>
   <p><code>FiveM</code> <code>RedM</code> <code>Qbox</code> <code>ox_lib</code> <code>oxmysql</code></p>
 

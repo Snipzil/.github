@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="42" viewBox="0 -3 114 42">
+  <title>Wireshark</title>
+  <rect x=".5" y=".5" width="113" height="35" rx="9" fill="#10101c" stroke="#4bcaff" stroke-opacity=".44"/>
+  <g transform="translate(8 7) scale(.9)" fill="none" stroke="#4bcaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h19C15 16 15 8 19 3 10 6 6 12 5 17H3z"/></g>
+  <text x="36" y="23" fill="#f7f4ff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Wireshark</text>
+</svg>

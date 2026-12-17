@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="42" viewBox="0 -3 114 42">
+  <title>NGINX</title>
+  <rect x=".5" y=".5" width="113" height="35" rx="9" fill="#10101c" stroke="#44e6aa" stroke-opacity=".44"/>
+  <g transform="translate(8 7) scale(.9)" fill="none" stroke="#44e6aa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7zM8 16V8l8 8V8"/></g>
+  <text x="36" y="23" fill="#f7f4ff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">NGINX</text>
+</svg>
