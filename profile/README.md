@@ -27,8 +27,10 @@
   <p><img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express&amp;theme=dark" width="200" alt="React, Tailwind CSS, Vite, Node.js and Express" /></p>
   <p><strong>Databases &amp; tools</strong></p>
   <p><img src="https://skillicons.dev/icons?i=mysql,sqlite,discordjs,git,github&amp;theme=dark" width="200" alt="MySQL, SQLite, Discord.js, Git and GitHub" /></p>
-  <p><strong>Game servers</strong></p>
-  <p><code>FiveM</code> <code>RedM</code> <code>Qbox</code> <code>ox_lib</code> <code>oxmysql</code></p>
+  <p><strong>Multiplayer platforms</strong></p>
+  <p><code>FiveM</code> <code>RedM</code></p>
+  <p><strong>FiveM scripting</strong></p>
+  <p>I build scripts for the <strong>Qbox</strong> framework using <code>ox_lib</code> for shared utilities and <code>oxmysql</code> for database queries.</p>
 
   <h2>Networking &amp; security</h2>
   <p>I click <kbd>Join</kbd>. What did my game send, and what came back?</p>
