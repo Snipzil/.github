@@ -9,6 +9,7 @@
   <p>I build server tools, web dashboards and Discord bots for gaming communities.</p>
   <p>I love reverse engineering & security.</p>
   <p>
+    <a href="https://snipz.dev"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-snipz.svg" alt="snipz.dev" /></a>
     <a href="https://discord.com/users/266051538194006016"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-discord.svg" alt="Discord" /></a>
     <a href="https://github.com/Snipzil?tab=repositories"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-repositories.svg" alt="Repositories" /></a>
     <a href="https://ko-fi.com/Snipzil"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-ko-fi.svg" alt="Ko-fi" /></a>
