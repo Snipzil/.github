@@ -29,10 +29,10 @@
   </details>
 
   <h2>GitHub activity</h2>
-  <p><a href="https://github.com/Snipzil?tab=overview"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/activity.svg" width="100%" alt="Snipzil’s GitHub contributions, active days and longest streak over the past 365 days" /></a></p>
+  <p><a href="https://github.com/Snipzil?tab=overview"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/activity.svg" width="680" alt="Snipzil’s GitHub contributions, active days and longest streak over the past 365 days" /></a></p>
 
   <p><strong>Most used languages in featured projects</strong></p>
-  <p><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/languages.svg" width="100%" alt="Language breakdown by code size across sxPanel and Snipz Admin Menu" /></p>
+  <p><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/languages.svg" width="680" alt="Language breakdown by code size across sxPanel and Snipz Admin Menu" /></p>
 
   <h2>My stack</h2>
   <p><strong>Languages</strong></p>
