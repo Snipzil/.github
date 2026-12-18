@@ -28,6 +28,9 @@
     <p><a href="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/overview.webp"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/overview.webp" width="100%" alt="sxPanel dashboard with live console, player list and server performance graphs" /></a></p>
   </details>
 
+  <h2>GitHub activity</h2>
+  <p><a href="https://github.com/Snipzil?tab=overview"><img src="./assets/activity.svg" width="100%" alt="Snipzil’s GitHub contributions, active days and longest streak over the past 365 days" /></a></p>
+
   <h2>My stack</h2>
   <p><strong>Languages</strong></p>
   <p><img src="https://skillicons.dev/icons?i=js,ts,py,cs,lua,html,css&amp;theme=dark" width="280" alt="JavaScript, TypeScript, Python, C#, Lua, HTML and CSS" /></p>
