@@ -28,9 +28,16 @@ jobs:
                 }
               }
             }' | python3 scripts/activity.py
-      - name: Save calendar if changed
+      - name: Render featured project languages
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add profile/assets/activity.svg
+          gh api repos/sxPanel/sxpanel/languages > "$RUNNER_TEMP/panel.json"
+          gh api repos/Snipzil/snipz_adminmenu/languages > "$RUNNER_TEMP/menu.json"
+          python3 scripts/languages.py "$RUNNER_TEMP/panel.json" "$RUNNER_TEMP/menu.json"
+      - name: Save profile stats if changed
+        run: |
+          git add profile/assets/activity.svg profile/assets/languages.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
