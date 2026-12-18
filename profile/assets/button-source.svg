@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="42" viewBox="0 -3 104 42">
+  <title>Source</title>
+  <rect x=".5" y=".5" width="103" height="35" rx="9" fill="#10101c" stroke="#c7baff" stroke-opacity=".58"/>
+  <g transform="translate(10 8) scale(.83)" color="#c7baff" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></g>
+  <text x="37" y="23" fill="#f7f4ff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Source</text>
+</svg>

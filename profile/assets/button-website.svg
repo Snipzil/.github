@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="42" viewBox="0 -3 112 42">
+  <title>Website</title>
+  <rect x=".5" y=".5" width="111" height="35" rx="9" fill="#10101c" stroke="#ff5595" stroke-opacity=".58"/>
+  <g transform="translate(10 8) scale(.83)" color="#ff5595" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></g>
+  <text x="37" y="23" fill="#f7f4ff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Website</text>
+</svg>

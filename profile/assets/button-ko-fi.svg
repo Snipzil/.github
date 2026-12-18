@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="42" viewBox="0 -3 90 42">
+  <title>Ko-fi</title>
+  <rect x=".5" y=".5" width="89" height="35" rx="9" fill="#10101c" stroke="#ff728d" stroke-opacity=".58"/>
+  <g transform="translate(10 8) scale(.83)" color="#ff728d" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h16v9q0 4-4 4H6q-4 0-4-4ZM18 7h2a3.5 3.5 0 010 7h-2"/><path fill="currentColor" stroke="none" d="M10 16C-1 8 9 7 10 10c1-3 11-2 0 6"/></g>
+  <text x="37" y="23" fill="#f7f4ff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Ko-fi</text>
+</svg>

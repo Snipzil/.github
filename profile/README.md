@@ -7,14 +7,22 @@
   </a>
   <h2>Hey, I’m Snipz 👋</h2>
   <p>I build server tools, web dashboards and Discord bots for gaming communities.</p>
-  <p>I love reverse engineering. Give me two apps that talk to each other and I’ll want to know what they’re saying.</p>
-  <p><a href="https://discord.com/users/266051538194006016">Discord</a> · <a href="https://github.com/Snipzil?tab=repositories">Repositories</a> · <a href="https://ko-fi.com/Snipzil">Ko-fi</a></p>
+  <p>I love reverse engineering & security.</p>
+  <p>
+    <a href="https://discord.com/users/266051538194006016"><img src="./assets/button-discord.svg" alt="Discord" /></a>
+    <a href="https://github.com/Snipzil?tab=repositories"><img src="./assets/button-repositories.svg" alt="Repositories" /></a>
+    <a href="https://ko-fi.com/Snipzil"><img src="./assets/button-ko-fi.svg" alt="Ko-fi" /></a>
+  </p>
 
   <h2><a href="https://sxpanel.org">sxPanel</a></h2>
   <p>My main project is a web dashboard and in-game staff menu for FiveM and RedM.</p>
   <p>Track performance spikes in the web console or manage players without leaving the game.</p>
   <p><a href="https://github.com/sxPanel/sxpanel/releases/latest"><img src="https://img.shields.io/github/v/release/sxPanel/sxpanel?style=flat-square&amp;color=ec0056&amp;labelColor=21152e" alt="Latest sxPanel release" /></a></p>
-  <p><a href="https://sxpanel.org"><strong>Website</strong></a> · <a href="https://github.com/sxPanel/sxpanel"><strong>Source</strong></a> · <a href="https://discord.gg/hUM3pQeGFc"><strong>Community</strong></a></p>
+  <p>
+    <a href="https://sxpanel.org"><img src="./assets/button-website.svg" alt="Website" /></a>
+    <a href="https://github.com/sxPanel/sxpanel"><img src="./assets/button-source.svg" alt="Source" /></a>
+    <a href="https://discord.gg/hUM3pQeGFc"><img src="./assets/button-community.svg" alt="Community" /></a>
+  </p>
   <details>
     <summary>Preview the sxPanel dashboard</summary>
     <p><a href="./assets/overview.webp"><img src="./assets/overview.webp" width="100%" alt="sxPanel dashboard with live console, player list and server performance graphs" /></a></p>
