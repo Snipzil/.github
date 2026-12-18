@@ -1,17 +1,17 @@
 <div align="center">
   <a href="https://sxpanel.org">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snipzil-sxpanel-still.png" />
-      <img src="./assets/snipzil-sxpanel.svg" width="100%" alt="Snipzil / sxPanel" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/snipzil-sxpanel-still.png" />
+      <img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/snipzil-sxpanel.svg" width="100%" alt="Snipzil / sxPanel" />
     </picture>
   </a>
   <h2>Hey, I’m Snipz 👋</h2>
   <p>I build server tools, web dashboards and Discord bots for gaming communities.</p>
   <p>I love reverse engineering & security.</p>
   <p>
-    <a href="https://discord.com/users/266051538194006016"><img src="./assets/button-discord.svg" alt="Discord" /></a>
-    <a href="https://github.com/Snipzil?tab=repositories"><img src="./assets/button-repositories.svg" alt="Repositories" /></a>
-    <a href="https://ko-fi.com/Snipzil"><img src="./assets/button-ko-fi.svg" alt="Ko-fi" /></a>
+    <a href="https://discord.com/users/266051538194006016"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-discord.svg" alt="Discord" /></a>
+    <a href="https://github.com/Snipzil?tab=repositories"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-repositories.svg" alt="Repositories" /></a>
+    <a href="https://ko-fi.com/Snipzil"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-ko-fi.svg" alt="Ko-fi" /></a>
   </p>
 
   <h2><a href="https://sxpanel.org">sxPanel</a></h2>
@@ -19,13 +19,13 @@
   <p>Track performance spikes in the web console or manage players without leaving the game.</p>
   <p><a href="https://github.com/sxPanel/sxpanel/releases/latest"><img src="https://img.shields.io/github/v/release/sxPanel/sxpanel?style=flat-square&amp;color=ec0056&amp;labelColor=21152e" alt="Latest sxPanel release" /></a></p>
   <p>
-    <a href="https://sxpanel.org"><img src="./assets/button-website.svg" alt="Website" /></a>
-    <a href="https://github.com/sxPanel/sxpanel"><img src="./assets/button-source.svg" alt="Source" /></a>
-    <a href="https://discord.gg/hUM3pQeGFc"><img src="./assets/button-community.svg" alt="Community" /></a>
+    <a href="https://sxpanel.org"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-website.svg" alt="Website" /></a>
+    <a href="https://github.com/sxPanel/sxpanel"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-source.svg" alt="Source" /></a>
+    <a href="https://discord.gg/hUM3pQeGFc"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/button-community.svg" alt="Community" /></a>
   </p>
   <details>
     <summary>Preview the sxPanel dashboard</summary>
-    <p><a href="./assets/overview.webp"><img src="./assets/overview.webp" width="100%" alt="sxPanel dashboard with live console, player list and server performance graphs" /></a></p>
+    <p><a href="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/overview.webp"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/overview.webp" width="100%" alt="sxPanel dashboard with live console, player list and server performance graphs" /></a></p>
   </details>
 
   <h2>My stack</h2>
@@ -36,14 +36,14 @@
   <p><strong>Databases &amp; tools</strong></p>
   <p><img src="https://skillicons.dev/icons?i=mysql,sqlite,discordjs,git,github&amp;theme=dark" width="200" alt="MySQL, SQLite, Discord.js, Git and GitHub" /></p>
   <p><strong>Hosting</strong></p>
-  <p>I usually host on <a href="https://www.ovhcloud.com/">OVHcloud</a> and sometimes use <a href="https://fly.io/">Fly.io</a>.</p>
+  <p>I usually host on <a href="https://www.ovhcloud.com/"><img src="https://cdn.simpleicons.org/ovh/418CE5" width="18" height="18" align="absmiddle" alt="" />&nbsp;OVHcloud</a> and sometimes use <a href="https://fly.io/"><img src="https://cdn.simpleicons.org/flydotio/9971ED" width="18" height="18" align="absmiddle" alt="" />&nbsp;Fly.io</a>.</p>
 
   <h2>Networking &amp; security</h2>
   <p>I click <kbd>Join</kbd>. What did my game send, and what came back?</p>
-  <p><img src="./assets/traffic.svg" width="420" alt="A game exchanges requests and responses with a server through an API" /></p>
+  <p><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/traffic.svg" width="420" alt="A game exchanges requests and responses with a server through an API" /></p>
   <p>
-    <a href="https://www.wireshark.org/"><img src="./assets/wireshark.svg" alt="Wireshark" /></a>&nbsp;<a href="https://nginx.org/"><img src="./assets/nginx.svg" alt="NGINX" /></a><br />
-    <a href="https://www.docker.com/"><img src="./assets/docker.svg" alt="Docker" /></a>&nbsp;<a href="https://github.com/gitleaks/gitleaks"><img src="./assets/gitleaks.svg" alt="Gitleaks" /></a>
+    <a href="https://www.wireshark.org/"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/wireshark.svg" alt="Wireshark" /></a>&nbsp;<a href="https://nginx.org/"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/nginx.svg" alt="NGINX" /></a><br />
+    <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/docker.svg" alt="Docker" /></a>&nbsp;<a href="https://github.com/gitleaks/gitleaks"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/gitleaks.svg" alt="Gitleaks" /></a>
   </p>
   <details>
     <summary>How I use these tools</summary>
