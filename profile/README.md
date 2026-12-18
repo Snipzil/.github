@@ -28,6 +28,12 @@
     <p><a href="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/overview.webp"><img src="https://raw.githubusercontent.com/Snipzil/.github/main/profile/assets/overview.webp" width="100%" alt="sxPanel dashboard with live console, player list and server performance graphs" /></a></p>
   </details>
 
+  <h2>GitHub activity</h2>
+  <p><a href="https://github.com/Snipzil?tab=overview"><img src="./assets/activity.svg" width="100%" alt="Snipzil’s GitHub contributions, active days and longest streak over the past 365 days" /></a></p>
+
+  <p><strong>Most used languages in featured projects</strong></p>
+  <p><img src="./assets/languages.svg" width="100%" alt="Language breakdown by code size across sxPanel and Snipz Admin Menu" /></p>
+
   <h2>My stack</h2>
   <p><strong>Languages</strong></p>
   <p><img src="https://skillicons.dev/icons?i=js,ts,py,cs,lua,html,css&amp;theme=dark" width="280" alt="JavaScript, TypeScript, Python, C#, Lua, HTML and CSS" /></p>
@@ -64,4 +70,9 @@
 
   <h3>Also on GitHub</h3>
   <p><a href="https://github.com/Snipzil/snipz_adminmenu"><strong>Snipz Admin Menu</strong></a> · An in-game Qbox menu for staff duty, vehicle controls and moderation.</p>
+
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer-still.png" />
+    <img src="./assets/footer.svg" width="100%" alt="snipz.dev" />
+  </picture>
 </div>

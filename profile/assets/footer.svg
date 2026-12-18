@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="132" viewBox="0 0 900 132">
+  <title>snipz.dev</title>
+  <defs>
+    <linearGradient id="neon">
+      <stop stop-color="#ff164e"/><stop offset=".25" stop-color="#ff38a5"/>
+      <stop offset=".5" stop-color="#af57ff"/><stop offset=".75" stop-color="#694fff"/><stop offset="1" stop-color="#208aff"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="900" height="132" rx="20"/></clipPath>
+    <filter id="bloom" x="-10%" y="-90%" width="120%" height="280%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <path id="wave" d="M-40 44 C115 0 138 132 300 108 S525 87 640 107 S804 7 940 39"/>
+    <path id="cross" d="M-40 12 C110 116 133 4 254 90 S524 79 619 103 S792 10 940 83"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .front {animation: lift 8s ease-in-out infinite}
+      .back {animation: lift 8s ease-in-out -4s infinite}
+      .pulse {animation: run 8s linear infinite}
+      .cursor {animation: blink 2s ease-in-out infinite}
+      @keyframes lift {0%,100% {transform:translate(-20px,7px)} 50% {transform:translate(20px,-10px)}}
+      @keyframes run {to {stroke-dashoffset:-1200}}
+      @keyframes blink {50% {opacity:.2}}
+    }
+  </style>
+  <g clip-path="url(#edge)">
+    <rect width="900" height="132" fill="#070510"/>
+    <g fill="none" stroke="url(#neon)">
+      <g class="back">
+        <use xlink:href="#cross" stroke-width="13" opacity=".45" filter="url(#bloom)"/>
+        <use xlink:href="#cross" opacity=".85" stroke-width="2"/>
+        <use xlink:href="#cross" y="8" opacity=".5"/>
+        <use xlink:href="#cross" y="16" opacity=".3"/>
+      </g>
+      <g class="front">
+        <use xlink:href="#wave" stroke-width="12" filter="url(#bloom)"/>
+        <use xlink:href="#wave" stroke-width="3"/>
+        <use xlink:href="#wave" y="7" opacity=".65"/>
+        <use xlink:href="#wave" y="14" opacity=".4"/>
+        <use xlink:href="#wave" class="pulse" stroke="#fff" stroke-width="2" stroke-dasharray="55 1145" opacity=".8"/>
+      </g>
+    </g>
+    <text x="450" y="64" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="40" fill="#fff"><tspan fill="#ff528f">&gt; </tspan>snipz<tspan fill="#bfafff">.dev</tspan><tspan class="cursor" fill="#62ccff">_</tspan></text>
+  </g>
+</svg>

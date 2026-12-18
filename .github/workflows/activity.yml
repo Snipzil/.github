@@ -1,0 +1,45 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f query='
+            query {
+              user(login: "Snipzil") {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' | python3 scripts/activity.py
+      - name: Render featured project languages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/sxPanel/sxpanel/languages > "$RUNNER_TEMP/panel.json"
+          gh api repos/Snipzil/snipz_adminmenu/languages > "$RUNNER_TEMP/menu.json"
+          python3 scripts/languages.py "$RUNNER_TEMP/panel.json" "$RUNNER_TEMP/menu.json"
+      - name: Save profile stats if changed
+        run: |
+          git add profile/assets/activity.svg profile/assets/languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh profile activity"
+          git push
